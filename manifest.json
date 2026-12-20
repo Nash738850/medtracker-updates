@@ -1,5 +1,5 @@
 {
- "version": "1.8.1",
- "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.1.bin",
- "notes": "Clock look fixes"
+ "version": "1.8.2",
+ "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.2.bin",
+ "notes": "Clock color, outline and see-through backgrounds, date in the bar"
 }
