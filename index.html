@@ -32,7 +32,7 @@
    <li>Wait about 2 minutes until it says it's done. Don't unplug it.</li>
    <li>Unplug it and plug it back in. The screen shows <b>Wi-Fi setup</b>. After that it gets updates on its own.</li>
   </ol>
-  <p><esp-web-install-button manifest="install-manifest.json">
+  <p><esp-web-install-button id="inst" manifest="install-manifest.json">
    <span slot="unsupported">This browser can't do it. Open this page in Chrome or Edge on a computer.</span>
    <span slot="not-allowed">This page has to be opened over https.</span>
   </esp-web-install-button></p>
@@ -41,6 +41,7 @@
  <div class="card muted">If the board isn't in the list: try another cable (some only charge), or hold the <b>BOOT</b> button while plugging it in.
  <br><br>For fun only. Not a medical device. Don't rely on it as the only way to remember medicine.</div>
 </main>
-<script>fetch('install-manifest.json').then(r=>r.json()).then(m=>document.getElementById('v').textContent=m.version).catch(()=>{})</script>
+<script>document.getElementById('inst').setAttribute('manifest','install-manifest.json?t='+Date.now());
+fetch('install-manifest.json?t='+Date.now()).then(r=>r.json()).then(m=>document.getElementById('v').textContent=m.version).catch(()=>{})</script>
 </body>
 </html>
