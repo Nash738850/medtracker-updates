@@ -1,5 +1,5 @@
 {
- "version": "1.8.3",
- "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.3.bin",
- "notes": "Change Wi-Fi works while connected; big clock while asleep"
+ "version": "1.8.4",
+ "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.4.bin",
+ "notes": "Overnight updates: checks again at 2 AM"
 }
