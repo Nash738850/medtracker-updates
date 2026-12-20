@@ -1,8 +1,8 @@
 {
   "name": "Med Tracker Dock",
-  "version": "1.7.1",
+  "version": "1.7.3",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32-S3", "parts": [ { "path": "medtracker-full-1.7.1.bin", "offset": 0 } ] }
+    { "chipFamily": "ESP32-S3", "parts": [ { "path": "medtracker-full-1.7.3.bin", "offset": 0 } ] }
   ]
 }
