@@ -1,5 +1,5 @@
 {
- "version": "1.7.1",
- "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.7.1.bin",
- "notes": "Updates now come from the medtracker-updates repo"
+ "version": "1.7.2",
+ "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.7.2.bin",
+ "notes": "Test: first update from the new updates repo"
 }
