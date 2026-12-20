@@ -1,5 +1,5 @@
 {
-  "version": "1.8.6",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.6.bin",
-  "notes": "Shows what changed after each update, and when the last update happened"
+  "version": "1.8.7",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.7.bin",
+  "notes": "Fixes the update note reopening all night; saves the last-updated time"
 }
