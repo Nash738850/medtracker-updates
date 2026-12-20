@@ -1,5 +1,5 @@
 {
-  "version": "1.8.8",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.8.bin",
-  "notes": "Screen ghosting protection + Fix ghosting button"
+  "version": "1.8.9",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.9.bin",
+  "notes": "Clock moves every hour; more ghosting protection"
 }
