@@ -1,5 +1,5 @@
 {
- "version": "1.7.3",
- "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.7.3.bin",
- "notes": "Test: update with the code repo private"
+ "version": "1.8.0",
+ "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-1.8.0.bin",
+ "notes": "Every few hours medicines, courses, weekly medicines, clock look, weekly summary"
 }
