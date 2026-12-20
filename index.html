@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Med Tracker Dock: set up a new board</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#12151b;color:#e8ecf2;margin:0;padding:24px;line-height:1.5}
+ main{max-width:640px;margin:0 auto}
+ h1{font-size:28px;margin:0 0 4px} .muted{color:#9aa4b2}
+ .card{background:#1c212a;border-radius:14px;padding:18px 20px;margin:18px 0}
+ ol{padding-left:22px;margin:8px 0} li{margin:6px 0}
+ .warn{background:#3a2a12;border:1px solid #a8741a;color:#ffd48a}
+ esp-web-install-button button{font-size:18px}
+ code{background:#262c37;padding:1px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+ <h1>Med Tracker Dock</h1>
+ <div class="muted">Set up a brand-new board. Version <span id="v">1.7.1</span></div>
+
+ <div class="card warn"><b>Only for a new or spare board.</b> This erases everything on it: medicines, history, people and Wi-Fi.
+ A dock that's already in use never needs this. It updates itself from Settings, Wi-Fi &amp; updates.</div>
+
+ <div class="card">
+  <ol>
+   <li>Use <b>Chrome or Edge on a computer</b> (not a phone). Nothing gets installed on your computer.</li>
+   <li>Plug the board into the computer with a <b>USB-C data cable</b>.</li>
+   <li>Click <b>Install</b> below, pick the board in the list (it may show as <code>USB JTAG/serial debug unit</code>), then <b>Install</b> again.</li>
+   <li>Wait about 2 minutes until it says it's done. Don't unplug it.</li>
+   <li>Unplug it and plug it back in. The screen shows <b>Wi-Fi setup</b>. After that it gets updates on its own.</li>
+  </ol>
+  <p><esp-web-install-button manifest="install-manifest.json">
+   <span slot="unsupported">This browser can't do it. Open this page in Chrome or Edge on a computer.</span>
+   <span slot="not-allowed">This page has to be opened over https.</span>
+  </esp-web-install-button></p>
+ </div>
+
+ <div class="card muted">If the board isn't in the list: try another cable (some only charge), or hold the <b>BOOT</b> button while plugging it in.
+ <br><br>For fun only. Not a medical device. Don't rely on it as the only way to remember medicine.</div>
+</main>
+<script>fetch('install-manifest.json').then(r=>r.json()).then(m=>document.getElementById('v').textContent=m.version).catch(()=>{})</script>
+</body>
+</html>
