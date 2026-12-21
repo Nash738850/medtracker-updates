@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.5.bin",
-  "notes": "People step whenever no people are set up"
+  "version": "2.0.6",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.6.bin",
+  "notes": "Time zone step after Wi-Fi on a new dock"
 }
