@@ -1,5 +1,5 @@
 {
-  "version": "2.0.7",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.7.bin",
-  "notes": "New sticker: move a medicine to a new tag"
+  "version": "2.0.8",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.8.bin",
+  "notes": "Fix: New sticker reads the new tag"
 }
