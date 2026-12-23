@@ -1,5 +1,5 @@
 {
-  "version": "2.0.8",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.8.bin",
-  "notes": "Fix: New sticker reads the new tag"
+  "version": "2.0.9",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.0.9.bin",
+  "notes": "New: shared medicines like Tylenol. Set it down, pick who and how many, and each person gets their own timer for when it's OK again."
 }
