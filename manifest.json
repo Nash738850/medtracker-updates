@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.1.1.bin",
-  "notes": "Refill soon now shows when fewer than 5 doses are left. The factory reset screen shows which version it goes back to."
+  "version": "2.1.2",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.1.2.bin",
+  "notes": "A new dock now starts at full brightness and half volume."
 }
