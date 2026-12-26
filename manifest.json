@@ -1,5 +1,5 @@
 {
-  "version": "2.1.4",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.1.4.bin",
-  "notes": "Touch feels quicker: the reader waits less after a tap, and an unplugged reader no longer slows the screen."
+  "version": "2.3.0",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.0.bin",
+  "notes": "New: pill boxes. Put one sticker on a morning or night pill box, list what's inside on the phone page, and setting it down logs them all. Also: battery support."
 }
