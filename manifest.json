@@ -1,5 +1,5 @@
 {
-  "version": "2.3.7",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.7.bin",
-  "notes": "Wi-Fi fixes: no power saving, auto reconnect, signal and drops on About. Phone page loads about 3x faster."
+  "version": "2.3.8",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.8.bin",
+  "notes": "Welcome back after Away: logs the trip or fixes pill counts. Took it buttons on the phone page."
 }
