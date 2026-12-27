@@ -1,5 +1,5 @@
 {
-  "version": "2.3.6",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.6.bin",
-  "notes": "New Refills screen: tap a yellow or red refill note on the home screen to see everything that's low, with days left, and tap one to type the new count."
+  "version": "2.3.7",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.7.bin",
+  "notes": "Wi-Fi fixes: no power saving, auto reconnect, signal and drops on About. Phone page loads about 3x faster."
 }
