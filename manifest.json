@@ -1,5 +1,5 @@
 {
-  "version": "2.3.1",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.1.bin",
-  "notes": "Pill boxes now ask Morning or Night when you set one down. New: pause reminders while someone is away (Settings > Reminders)."
+  "version": "2.3.2",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.2.bin",
+  "notes": "Pill boxes: pick Morning & Night (or once a day) when setting one up, add what's in each section right on the dock, and keep pill counts so you know when to refill."
 }
