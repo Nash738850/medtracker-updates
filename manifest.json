@@ -1,5 +1,5 @@
 {
-  "version": "2.3.4",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.4.bin",
-  "notes": "Refill soon now shows with a week of pills left. At 3 days it turns red and pops up a loud alert every morning and evening until it's refilled."
+  "version": "2.3.5",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.5.bin",
+  "notes": "Save the phone page to your Home Screen: it now shows as Medications with a pill icon."
 }
