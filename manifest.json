@@ -1,5 +1,5 @@
 {
-  "version": "2.3.3",
-  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.3.bin",
-  "notes": "Pill boxes have their own settings page that lists each section, and Refilled asks which medicine and how many. History can show one person. New Away button in Settings."
+  "version": "2.3.4",
+  "url": "https://raw.githubusercontent.com/Nash738850/medtracker-updates/main/medtracker-app-2.3.4.bin",
+  "notes": "Refill soon now shows with a week of pills left. At 3 days it turns red and pops up a loud alert every morning and evening until it's refilled."
 }
